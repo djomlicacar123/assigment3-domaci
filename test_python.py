@@ -1,8 +1,8 @@
-someNumber = 10
+broj = 5
 
-if(someNumber <= 0):
-    print("Over zerro")
-elif(someNumber < 0):
-    print("Bellow zerro")
+if broj == 0:
+    print("Broj je jednak nuli")
+elif broj < 0:
+    print("Broj je manji od nule")
 else:
-    print("zerro")
+    print("Broj je veći od nule")
